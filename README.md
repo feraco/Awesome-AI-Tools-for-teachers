@@ -70,6 +70,9 @@ This list compiles cutting-edge AI tools tailored for science research educators
 
 ---
 
+
+- **[ViralForge](https://github.com/fendouai/ViralForge)**  
+  Local video structure analysis and editable VFML project exports through CLI and MCP; generation adapters remain incomplete.
 ## 🌍 Biodiversity and Environmental Monitoring
 - **[iNaturalist - Biodiversity Monitoring](https://www.inaturalist.org/)**  
   Identify and monitor biodiversity using AI for ecological research.
