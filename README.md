@@ -52,6 +52,9 @@ This list compiles cutting-edge AI tools tailored for science research educators
 
 ---
 
+
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)**  
+  Structured model drawing instructions, replayable whiteboard lessons and maintainer-run model comparisons; new generation requires API keys.
 ## 🤖 Robotics and Automation
 - **[6-Axis Robotic Arm Training](https://huggingface.co/spaces/lerobot/visualize_dataset)**  
   Explore datasets and train robotic arms for advanced tasks.
