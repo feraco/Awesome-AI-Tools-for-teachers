@@ -52,6 +52,9 @@ This list compiles cutting-edge AI tools tailored for science research educators
 
 ---
 
+
+- **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)**  
+  An open-source tutor skill and chapter-path app for source-grounded study sessions and quizzes, with permission-gated actions; own-material generation requires API keys.
 ## 🤖 Robotics and Automation
 - **[6-Axis Robotic Arm Training](https://huggingface.co/spaces/lerobot/visualize_dataset)**  
   Explore datasets and train robotic arms for advanced tasks.
